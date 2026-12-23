@@ -14,9 +14,9 @@
    12. Faixa das promessas
    13. Peruntas
    14. Frase de bruxelas
-   16. Contacto
-   17. RODAPÉ E BARRA FIXA
-   18. Movimento reduzido
+   15. Contacto
+   16. RODAPÉ E BARRA FIXA
+   17. Movimento reduzido
 
    ============================================================ */
 
@@ -777,7 +777,7 @@ padding: 44px 0;
   line-height: 1.15;
 }
 
-/* ============ 16. CONTACTO ============ */
+/* ============ 15. Contacto ============ */
 
 .contacto {
   padding: 72px 0 64px;
@@ -801,7 +801,7 @@ padding: 44px 0;
   padding-bottom: 4px;
 }
 
-/* ============ 17. RODAPÉ E BARRA FIXA ============ */
+/* ============ 16. RODAPÉ E BARRA FIXA ============ */
 
 .rodape {
   padding: 34px 0 120px;
@@ -890,7 +890,7 @@ padding: 44px 0;
   color: var(--fundo);
 }
 
-/* ============ 18. MOVIMENTO REDUZIDO ============ */
+/* ============ 17. Movimento reduzido ============ */
 
 @media (prefers-reduced-motion: reduce) {
   * {
