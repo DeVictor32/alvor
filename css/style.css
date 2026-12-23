@@ -534,6 +534,10 @@ h1 {
   text-underline-offset: 5px;
 }
 
+.produto-link + .produto-link {
+  margin-left: 22px;
+}
+
 @media (min-width: 820px) {
   .produtos {
     display: grid;
