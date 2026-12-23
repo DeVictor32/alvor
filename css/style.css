@@ -14,9 +14,9 @@
    12. Faixa das promessas
    13. Peruntas
    14. Frase de bruxelas
-   15. Faixa final
-   16. RODAPÉ E BARRA FIXA
-   17. Movimento reduzido
+   16. Contacto
+   17. RODAPÉ E BARRA FIXA
+   18. Movimento reduzido
 
    ============================================================ */
 
@@ -711,6 +711,12 @@ padding: 44px 0;
   line-height: 1.2;
 }
 
+.faixa-final-texto {
+  font-weight: 300;
+  font-size: clamp(28px, 5vw, 44px);
+  line-height: 1.08;
+}
+
 /* ============ 13. PERGUNTAS ============ */
 
 .perguntas-lista {
@@ -757,8 +763,10 @@ padding: 44px 0;
 }
 
 .frase-de-bruxelas {
-  padding-top: 150px;
-  border-top: 1px solid var(--dourado);
+  background: var(--fundo-escuro);
+  color: var(--texto-no-escuro);
+  margin-top: 80px;
+  padding: 72px 0;
 }
 /* ============ 14. FRASE DE BRUXELAS ============ */
 
@@ -769,16 +777,31 @@ padding: 44px 0;
   line-height: 1.15;
 }
 
-/* ============ 15. FAIXA FINAL ============ */
+/* ============ 16. CONTACTO ============ */
 
-.faixa-final-texto {
-  font-weight: 300;
-  font-size: clamp(28px, 5vw, 44px);
-  line-height: 1.08;
-  margin-bottom: 36px;
+.contacto {
+  padding: 72px 0 64px;
+  text-align: center;
 }
 
-/* ============ 16. RODAPÉ E BARRA FIXA ============ */
+.contacto h2 {
+  font: 11px system-ui, sans-serif;
+  letter-spacing: .18em;
+  text-transform: uppercase;
+  color: var(--texto-suave);
+  margin-bottom: 20px;
+}
+
+.contacto-email {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: clamp(20px, 3vw, 26px);
+  color: var(--texto);
+  text-decoration: none;
+  border-bottom: 1px solid var(--dourado);
+  padding-bottom: 4px;
+}
+
+/* ============ 17. RODAPÉ E BARRA FIXA ============ */
 
 .rodape {
   padding: 34px 0 120px;
@@ -835,9 +858,39 @@ padding: 44px 0;
   color: var(--dourado);
 }
 
+.voltar-topo {
+  position: fixed;
+  right: 20px;
+  bottom: 76px;
+  z-index: 60;
+  width: 44px;
+  height: 44px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border: 1px solid var(--texto);
+  background: var(--fundo);
+  color: var(--texto);
+  font-size: 18px;
+  text-decoration: none;
+  opacity: 0;
+  pointer-events: none;
+  transform: translateY(8px);
+  transition: opacity .35s, transform .35s, background .35s, color .35s;
+}
 
+.voltar-topo.mostrar {
+  opacity: 1;
+  pointer-events: auto;
+  transform: none;
+}
 
-/* ============ 16. MOVIMENTO REDUZIDO ============ */
+.voltar-topo:hover {
+  background: var(--texto);
+  color: var(--fundo);
+}
+
+/* ============ 18. MOVIMENTO REDUZIDO ============ */
 
 @media (prefers-reduced-motion: reduce) {
   * {
@@ -884,9 +937,6 @@ padding: 44px 0;
   cursor: default;
 }
 
-.sobre-alvor {
-  max-width: 760px;
-}
 
 .sobre-alvor h2 {
   max-width: 650px;
@@ -898,6 +948,7 @@ padding: 44px 0;
   margin-top: 12px;
   color: var(--texto-suave);
 }
+
 
 @media (max-width: 819px) {
   .hero-grade {
