@@ -703,6 +703,11 @@ h1 {
 padding: 44px 0;
 }
 
+.faixa-sobre {
+  margin-top: 26px;
+  margin-bottom: 36px;
+}
+
 .faixa-conteudo {
   display: grid;
   grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
@@ -713,12 +718,6 @@ padding: 44px 0;
   font-size: 24px;
   font-weight: 300;
   line-height: 1.2;
-}
-
-.faixa-final-texto {
-  font-weight: 300;
-  font-size: clamp(28px, 5vw, 44px);
-  line-height: 1.08;
 }
 
 /* ============ 13. PERGUNTAS ============ */
@@ -944,10 +943,10 @@ padding: 44px 0;
 
 .sobre-alvor h2 {
   max-width: 650px;
-  margin: 18px 0 24px;
+  margin: 0;
 }
 
-.sobre-alvor > p:not(.texto-miudo) {
+.sobre-alvor p:not(.texto-miudo) {
   max-width: 620px;
   margin-top: 12px;
   color: var(--texto-suave);
