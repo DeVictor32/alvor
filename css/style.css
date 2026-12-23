@@ -504,7 +504,7 @@ h1 {
 
 @keyframes rolar-portatil {
   to {
-    transform: translateY(-55%);
+    transform: translateY(-79%);
   }
 }
 
@@ -575,6 +575,16 @@ h1 {
   to {
     transform: translateY(-76%);
   }
+}
+
+@keyframes rolar-serment {
+  to {
+    transform: translateY(-76%);
+  }
+}
+
+.produto:nth-child(3) .telefone-conteudo {
+  animation-name: rolar-serment;
 }
 
 .produto:nth-child(1) .telefone-conteudo {
