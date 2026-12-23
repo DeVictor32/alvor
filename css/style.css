@@ -571,6 +571,16 @@ h1 {
   }
 }
 
+@keyframes rolar-lumen {
+  to {
+    transform: translateY(-76%);
+  }
+}
+
+.produto:nth-child(1) .telefone-conteudo {
+  animation-name: rolar-lumen;
+}
+
 /* ============ 9. DENTRO DO VOW ============ */
 
 .dentro-do-vow-lista {
